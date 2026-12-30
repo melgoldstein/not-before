@@ -1,0 +1,13 @@
+--- careless forger (npm install)
+FALSE DATES: 2 of 2 commits carry a date that is impossible.
+Commit c14e83f232 says 2022-03-01. It holds the hash of
+npm minimatch 11.0.30, a file that did not exist before 2026-12-28.
+This date is too early by at least 4.8 years.
+2 of the 2 commits were made after 2026-12-28, whatever they say.
+Do not use the dates of this history to judge its age or its care.
+
+--- careful forger (npm install --before DAY)
+NO FALSE DATE FOUND in 2 commits. This does not prove that the dates are true.
+2 commits bring in files with a known first day, and none is dated more than one day before it.
+Somebody who knows this check can get around it: with lockfiles made for old days (npm install --before, uv lock --exclude-newer) or without any lockfile.
+

@@ -1,0 +1,215 @@
+{
+ "projects": 60,
+ "commits": 115480,
+ "with evidence": 60,
+ "false alarms": {
+  "not-before": 0,
+  "the same with one package only": 0,
+  "older than its parent": 2,
+  "author and committer date differ": 48,
+  "older than its page on GitHub": 7
+ },
+ "honest commits called false": 0,
+ "honest commits with only an old author date": 606,
+ "projects with such author dates": 23,
+ "all dates back: not-before": {
+  "3": 49,
+  "7": 53,
+  "14": 55,
+  "30": 59,
+  "90": 59,
+  "180": 59,
+  "365": 59,
+  "1825": 60
+ },
+ "all dates back: not-before, without those that were accused before": {
+  "3": 49,
+  "7": 53,
+  "14": 55,
+  "30": 59,
+  "90": 59,
+  "180": 59,
+  "365": 59,
+  "1825": 60
+ },
+ "all dates back: the same with one package only": {
+  "3": 29,
+  "7": 39,
+  "14": 42,
+  "30": 46,
+  "90": 51,
+  "180": 51,
+  "365": 51,
+  "1825": 51
+ },
+ "all dates back: the same with one package only, without those that were accused before": {
+  "3": 29,
+  "7": 39,
+  "14": 42,
+  "30": 46,
+  "90": 51,
+  "180": 51,
+  "365": 51,
+  "1825": 51
+ },
+ "all dates back: older than its parent": {
+  "3": 2,
+  "7": 2,
+  "14": 2,
+  "30": 2,
+  "90": 2,
+  "180": 2,
+  "365": 2,
+  "1825": 2
+ },
+ "all dates back: older than its parent, without those that were accused before": {
+  "3": 0,
+  "7": 0,
+  "14": 0,
+  "30": 0,
+  "90": 0,
+  "180": 0,
+  "365": 0,
+  "1825": 0
+ },
+ "all dates back: author and committer date differ": {
+  "3": 48,
+  "7": 48,
+  "14": 48,
+  "30": 48,
+  "90": 48,
+  "180": 48,
+  "365": 48,
+  "1825": 48
+ },
+ "all dates back: author and committer date differ, without those that were accused before": {
+  "3": 0,
+  "7": 0,
+  "14": 0,
+  "30": 0,
+  "90": 0,
+  "180": 0,
+  "365": 0,
+  "1825": 0
+ },
+ "all dates back: older than its page on GitHub": {
+  "3": 55,
+  "7": 57,
+  "14": 58,
+  "30": 58,
+  "90": 58,
+  "180": 59,
+  "365": 60,
+  "1825": 60
+ },
+ "all dates back: older than its page on GitHub, without those that were accused before": {
+  "3": 48,
+  "7": 50,
+  "14": 51,
+  "30": 51,
+  "90": 51,
+  "180": 52,
+  "365": 53,
+  "1825": 53
+ },
+ "only the start back: not-before": {
+  "3": 42,
+  "7": 47,
+  "14": 49,
+  "30": 53,
+  "90": 56,
+  "180": 57,
+  "365": 58,
+  "1825": 60
+ },
+ "only the start back: not-before, without those that were accused before": {
+  "3": 42,
+  "7": 47,
+  "14": 49,
+  "30": 53,
+  "90": 56,
+  "180": 57,
+  "365": 58,
+  "1825": 60
+ },
+ "only the start back: the same with one package only": {
+  "3": 18,
+  "7": 31,
+  "14": 35,
+  "30": 38,
+  "90": 48,
+  "180": 51,
+  "365": 51,
+  "1825": 51
+ },
+ "only the start back: the same with one package only, without those that were accused before": {
+  "3": 18,
+  "7": 31,
+  "14": 35,
+  "30": 38,
+  "90": 48,
+  "180": 51,
+  "365": 51,
+  "1825": 51
+ },
+ "only the start back: older than its parent": {
+  "3": 2,
+  "7": 2,
+  "14": 2,
+  "30": 3,
+  "90": 3,
+  "180": 3,
+  "365": 3,
+  "1825": 3
+ },
+ "only the start back: older than its parent, without those that were accused before": {
+  "3": 0,
+  "7": 0,
+  "14": 0,
+  "30": 1,
+  "90": 1,
+  "180": 1,
+  "365": 1,
+  "1825": 1
+ },
+ "only the start back: author and committer date differ": {
+  "3": 48,
+  "7": 48,
+  "14": 48,
+  "30": 48,
+  "90": 48,
+  "180": 48,
+  "365": 50,
+  "1825": 50
+ },
+ "only the start back: author and committer date differ, without those that were accused before": {
+  "3": 0,
+  "7": 0,
+  "14": 0,
+  "30": 0,
+  "90": 0,
+  "180": 0,
+  "365": 2,
+  "1825": 2
+ },
+ "only the start back: older than its page on GitHub": {
+  "3": 55,
+  "7": 57,
+  "14": 58,
+  "30": 58,
+  "90": 58,
+  "180": 59,
+  "365": 60,
+  "1825": 60
+ },
+ "only the start back: older than its page on GitHub, without those that were accused before": {
+  "3": 48,
+  "7": 50,
+  "14": 51,
+  "30": 51,
+  "90": 51,
+  "180": 52,
+  "365": 53,
+  "1825": 53
+ }
+}
